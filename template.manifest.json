@@ -1,26 +1,7 @@
 {
-  "templateId": "heights-luxury",
-  "version": "1.0.0",
-  "assetStorage": {
-    "type": "r2",
-    "bucket": "template-assets",
-    "prefix": "templates/heights-luxury"
-  },
   "gates": [
     {
       "id": "lead-capture",
-      "statePath": "price-unlock.state",
-      "defaultState": "locked",
-      "formState": "modal",
-      "successState": "unlocked",
-      "persistStates": [
-        "unlocked"
-      ],
-      "persist": true,
-      "formSectionId": "price-unlock",
-      "siteToken": "demo-heights-luxury",
-      "submissionEndpoint": null,
-      "supabaseAnonKey": null,
       "actions": [
         {
           "id": "price",
@@ -30,73 +11,26 @@
           "id": "brochure",
           "mode": "download"
         }
-      ]
-    }
-  ],
-  "gateActionOwnership": {
-    "lead-capture": {
-      "price": [
-        "price-unlock"
       ],
-      "brochure": [
-        "brochure"
-      ]
-    }
-  },
-  "leadSources": {
-    "contact": {
-      "label": "Contact",
-      "kind": "contact",
-      "sectionId": "contact-form"
-    },
-    "price-unlock": {
-      "label": "Price Unlock",
-      "kind": "gate",
-      "sectionId": "price-unlock",
-      "gateId": "lead-capture"
-    }
-  },
-  "stateTypes": {
-    "hero.heroMediaType": {
-      "type": "enum",
-      "values": [
-        "image",
-        "carousel",
-        "video"
-      ],
-      "default": "image",
-      "persist": false,
-      "description": "Hero section media display mode"
-    },
-    "media-showcase.mediaType": {
-      "type": "enum",
-      "values": [
-        "image",
-        "video",
-        "iframe"
-      ],
-      "default": "image",
-      "persist": false,
-      "description": "Media showcase content type"
-    },
-    "price-unlock.state": {
-      "type": "enum",
-      "values": [
-        "locked",
-        "modal",
+      "persist": true,
+      "formState": "modal",
+      "siteToken": "70d0bf7f-0acb-40ac-8d92-b998fcb1bbd6",
+      "statePath": "price-unlock.state",
+      "defaultState": "locked",
+      "successState": "unlocked",
+      "formSectionId": "price-unlock",
+      "persistStates": [
         "unlocked"
       ],
-      "default": "locked",
-      "persist": true,
-      "description": "Price unlock gate state"
+      "supabaseAnonKey": "sb_publishable_-Gf9LXspmXcMJCTebm2EGA_RXQqvkWT",
+      "submissionEndpoint": "https://ryzeqjusawykhpzqavzr.supabase.co/functions/v1/submit-form"
     }
-  },
-  "collections": [],
+  ],
   "pages": [
     {
       "id": "home",
-      "path": "/",
       "name": "Home",
+      "path": "/",
       "required": true,
       "sections": [
         "hero",
@@ -111,29 +45,42 @@
     },
     {
       "id": "404",
-      "path": "/404",
       "name": "404 Error",
+      "path": "/404",
       "required": true,
       "sections": [
         "error-page"
       ]
     }
   ],
-  "globalSections": [
-    "navigation",
-    "footer",
-    "seo"
-  ],
+  "theme": {
+    "data": {
+      "colors": {
+        "muted": "#888888",
+        "border": "#E0DDD8",
+        "primary": "#0A1118",
+        "surface": "#F7F6F2",
+        "background": "#ffffff",
+        "primaryForeground": "#ffffff"
+      },
+      "radius": {
+        "base": "0px"
+      },
+      "typography": {
+        "fontSans": "'Inter', sans-serif",
+        "fontSerif": "'Playfair Display', serif"
+      }
+    }
+  },
+  "version": "1.0.0",
   "sections": [
     {
       "id": "navigation",
+      "data": {
+        "logoText": "HEIGHTS",
+        "logoImageUrl": ""
+      },
       "name": "Navigation Bar",
-      "description": "Top navigation with logo, CTA fields, and section-owned links.",
-      "required": true,
-      "enabled": true,
-      "imageSlots": [
-        "logoImageUrl"
-      ],
       "schema": {
         "type": "object",
         "required": [
@@ -153,22 +100,66 @@
           }
         }
       },
+      "enabled": true,
       "dataType": "object",
-      "data": {
-        "logoText": "HEIGHTS",
-        "logoImageUrl": ""
-      },
-      "showInNav": false
+      "required": true,
+      "showInNav": false,
+      "imageSlots": [
+        "logoImageUrl"
+      ],
+      "description": "Top navigation with logo, CTA fields, and section-owned links."
     },
     {
       "id": "seo",
+      "data": {
+        "image": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/sites/luxury-test/hero/backgroundImage.jpeg",
+        "title": "Heights Luxury Template",
+        "locale": "en_AE",
+        "imageAlt": "Aerial view of the Heights Luxury Template property",
+        "keywords": [
+          "heights luxury template",
+          "luxury property template",
+          "luxury villa",
+          "premium community",
+          "wellness community",
+          "sustainable living",
+          "AED 6 million"
+        ],
+        "language": "en",
+        "description": "Discover the Heights Luxury Template — a neutral luxury property showcase for refined living, landscaped surroundings, and premium amenities.",
+        "googleAdsId": null,
+        "metaPixelId": null,
+        "canonicalUrl": null,
+        "structuredData": {
+          "geo": {
+            "latitude": null,
+            "longitude": null
+          },
+          "url": null,
+          "address": {
+            "region": "Template Region",
+            "street": "",
+            "country": "AE",
+            "locality": "Template District",
+            "postalCode": ""
+          },
+          "developer": {
+            "url": null,
+            "logo": null,
+            "name": "Heights Luxury Template"
+          },
+          "datePosted": null,
+          "priceRange": {
+            "low": 6720888,
+            "high": 15000000,
+            "currency": "AED"
+          },
+          "description": "A neutral luxury property showcase where landscaped surroundings form a vibrant and sustainable community.",
+          "propertyName": "Heights Luxury Template",
+          "propertyType": "Villa"
+        }
+      },
       "name": "SEO & Structured Data",
-      "description": "Meta tags, social sharing image, JSON-LD structured data.",
-      "required": true,
-      "enabled": true,
-      "imageSlots": [
-        "image"
-      ],
       "schema": {
         "type": "object",
         "required": [
@@ -176,104 +167,149 @@
           "description"
         ],
         "properties": {
-          "title": {
-            "type": "string",
-            "uiLabel": "Page Title",
-            "uiSection": "content",
-            "aiHint": "Concise page title under 60 chars: property type + location + key feature"
-          },
-          "description": {
-            "type": "string",
-            "uiLabel": "Meta Description",
-            "uiWidget": "textarea",
-            "uiSection": "content",
-            "aiHint": "Compelling summary 120-155 chars with price and top amenities"
-          },
-          "keywords": {
-            "type": "array",
-            "description": "SEO keywords for the property",
-            "uiLabel": "Keywords",
-            "items": {
-              "type": "string"
-            },
-            "aiHint": "5-8 keywords: property type, location, unique features, price segment"
-          },
           "image": {
             "type": "string",
             "uiLabel": "Social Share Image",
             "uiWidget": "imageUpload",
             "uiSection": "media"
           },
-          "imageAlt": {
+          "title": {
             "type": "string",
-            "description": "Alt text for the social sharing image",
-            "uiLabel": "Social Image Alt Text"
+            "aiHint": "Concise page title under 60 chars: property type + location + key feature",
+            "uiLabel": "Page Title",
+            "uiSection": "content"
           },
           "locale": {
             "type": "string",
-            "description": "Locale code (e.g. en_US, en_IN)",
-            "uiLabel": "Locale"
+            "uiLabel": "Locale",
+            "description": "Locale code (e.g. en_US, en_IN)"
+          },
+          "imageAlt": {
+            "type": "string",
+            "uiLabel": "Social Image Alt Text",
+            "description": "Alt text for the social sharing image"
+          },
+          "keywords": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "aiHint": "5-8 keywords: property type, location, unique features, price segment",
+            "uiLabel": "Keywords",
+            "description": "SEO keywords for the property"
           },
           "language": {
             "type": "string",
+            "aiHint": "ISO 639-1 language code (e.g. en, hi, ar)",
             "uiLabel": "Language",
-            "uiSection": "settings",
-            "aiHint": "ISO 639-1 language code (e.g. en, hi, ar)"
+            "uiSection": "settings"
           },
-          "canonicalUrl": {
+          "description": {
             "type": "string",
-            "description": "Canonical URL — injected at deploy time",
-            "uiLabel": "Canonical URL",
-            "aiIgnore": true,
-            "editable": false
-          },
-          "metaPixelId": {
-            "type": "string",
-            "description": "Meta (Facebook) Pixel ID — numeric ID only, e.g. 1234567890123",
-            "uiLabel": "Meta Pixel ID",
-            "uiSection": "settings",
-            "aiIgnore": true
+            "aiHint": "Compelling summary 120-155 chars with price and top amenities",
+            "uiLabel": "Meta Description",
+            "uiWidget": "textarea",
+            "uiSection": "content"
           },
           "googleAdsId": {
             "type": "string",
-            "description": "Google Ads Measurement ID — e.g. AW-123456789",
             "uiLabel": "Google Ads ID",
+            "aiIgnore": true,
             "uiSection": "settings",
-            "aiIgnore": true
+            "description": "Google Ads Measurement ID — e.g. AW-123456789"
+          },
+          "metaPixelId": {
+            "type": "string",
+            "uiLabel": "Meta Pixel ID",
+            "aiIgnore": true,
+            "uiSection": "settings",
+            "description": "Meta (Facebook) Pixel ID — numeric ID only, e.g. 1234567890123"
+          },
+          "canonicalUrl": {
+            "type": "string",
+            "uiLabel": "Canonical URL",
+            "aiIgnore": true,
+            "editable": false,
+            "description": "Canonical URL — injected at deploy time"
           },
           "structuredData": {
             "type": "object",
-            "description": "JSON-LD structured data fields",
             "uiLabel": "Structured Data",
             "properties": {
-              "propertyName": {
-                "type": "string",
-                "uiLabel": "Property Name",
-                "aiHint": "Full property or project name"
-              },
-              "propertyType": {
-                "type": "string",
-                "uiLabel": "Property Type",
-                "aiHint": "e.g. Apartment, Villa, Penthouse, Studio, Townhouse"
-              },
-              "description": {
-                "type": "string",
-                "uiLabel": "Property Description",
-                "aiHint": "Detailed property description for structured data"
+              "geo": {
+                "type": "object",
+                "uiLabel": "Coordinates",
+                "properties": {
+                  "latitude": {
+                    "type": "number",
+                    "uiLabel": "Latitude"
+                  },
+                  "longitude": {
+                    "type": "number",
+                    "uiLabel": "Longitude"
+                  }
+                }
               },
               "url": {
                 "type": "string",
-                "description": "Injected at deploy time",
                 "uiLabel": "Property URL",
                 "aiIgnore": true,
-                "editable": false
+                "editable": false,
+                "description": "Injected at deploy time"
+              },
+              "address": {
+                "type": "object",
+                "uiLabel": "Address",
+                "properties": {
+                  "region": {
+                    "type": "string",
+                    "aiHint": "State, emirate, or administrative region",
+                    "uiLabel": "State / Region"
+                  },
+                  "street": {
+                    "type": "string",
+                    "uiLabel": "Street Address"
+                  },
+                  "country": {
+                    "type": "string",
+                    "aiHint": "ISO 3166-1 alpha-2 country code: IN, AE, US, SG, etc.",
+                    "uiLabel": "Country (ISO 3166-1)"
+                  },
+                  "locality": {
+                    "type": "string",
+                    "aiHint": "City or neighborhood name",
+                    "uiLabel": "City / Locality"
+                  },
+                  "postalCode": {
+                    "type": "string",
+                    "uiLabel": "Postal Code"
+                  }
+                }
+              },
+              "developer": {
+                "type": "object",
+                "uiLabel": "Developer / Agent",
+                "properties": {
+                  "url": {
+                    "type": "string",
+                    "uiLabel": "Developer Website"
+                  },
+                  "logo": {
+                    "type": "string",
+                    "uiLabel": "Developer Logo URL"
+                  },
+                  "name": {
+                    "type": "string",
+                    "uiLabel": "Developer Name"
+                  }
+                }
               },
               "datePosted": {
                 "type": "string",
-                "description": "Injected at deploy time",
                 "uiLabel": "Date Posted",
                 "aiIgnore": true,
-                "editable": false
+                "editable": false,
+                "description": "Injected at deploy time"
               },
               "priceRange": {
                 "type": "object",
@@ -289,233 +325,93 @@
                   },
                   "currency": {
                     "type": "string",
-                    "uiLabel": "Currency (ISO 4217)",
-                    "aiHint": "ISO 4217 currency code: INR, AED, USD, SGD, etc."
+                    "aiHint": "ISO 4217 currency code: INR, AED, USD, SGD, etc.",
+                    "uiLabel": "Currency (ISO 4217)"
                   }
                 }
               },
-              "address": {
-                "type": "object",
-                "uiLabel": "Address",
-                "properties": {
-                  "street": {
-                    "type": "string",
-                    "uiLabel": "Street Address"
-                  },
-                  "locality": {
-                    "type": "string",
-                    "uiLabel": "City / Locality",
-                    "aiHint": "City or neighborhood name"
-                  },
-                  "region": {
-                    "type": "string",
-                    "uiLabel": "State / Region",
-                    "aiHint": "State, emirate, or administrative region"
-                  },
-                  "postalCode": {
-                    "type": "string",
-                    "uiLabel": "Postal Code"
-                  },
-                  "country": {
-                    "type": "string",
-                    "uiLabel": "Country (ISO 3166-1)",
-                    "aiHint": "ISO 3166-1 alpha-2 country code: IN, AE, US, SG, etc."
-                  }
-                }
+              "description": {
+                "type": "string",
+                "aiHint": "Detailed property description for structured data",
+                "uiLabel": "Property Description"
               },
-              "geo": {
-                "type": "object",
-                "uiLabel": "Coordinates",
-                "properties": {
-                  "latitude": {
-                    "type": "number",
-                    "uiLabel": "Latitude"
-                  },
-                  "longitude": {
-                    "type": "number",
-                    "uiLabel": "Longitude"
-                  }
-                }
+              "propertyName": {
+                "type": "string",
+                "aiHint": "Full property or project name",
+                "uiLabel": "Property Name"
               },
-              "developer": {
-                "type": "object",
-                "uiLabel": "Developer / Agent",
-                "properties": {
-                  "name": {
-                    "type": "string",
-                    "uiLabel": "Developer Name"
-                  },
-                  "url": {
-                    "type": "string",
-                    "uiLabel": "Developer Website"
-                  },
-                  "logo": {
-                    "type": "string",
-                    "uiLabel": "Developer Logo URL"
-                  }
-                }
+              "propertyType": {
+                "type": "string",
+                "aiHint": "e.g. Apartment, Villa, Penthouse, Studio, Townhouse",
+                "uiLabel": "Property Type"
               }
-            }
+            },
+            "description": "JSON-LD structured data fields"
           }
         }
       },
+      "enabled": true,
       "dataType": "object",
-      "data": {
-        "title": "Heights Luxury Template",
-        "description": "Discover the Heights Luxury Template — a neutral luxury property showcase for refined living, landscaped surroundings, and premium amenities.",
-        "keywords": [
-          "heights luxury template",
-          "luxury property template",
-          "luxury villa",
-          "premium community",
-          "wellness community",
-          "sustainable living",
-          "AED 6 million"
-        ],
-        "image": "",
-        "imageAlt": "Aerial view of the Heights Luxury Template property",
-        "locale": "en_AE",
-        "language": "en",
-        "canonicalUrl": null,
-        "metaPixelId": null,
-        "googleAdsId": null,
-        "structuredData": {
-          "propertyName": "Heights Luxury Template",
-          "propertyType": "Villa",
-          "description": "A neutral luxury property showcase where landscaped surroundings form a vibrant and sustainable community.",
-          "url": null,
-          "datePosted": null,
-          "priceRange": {
-            "low": 6720888,
-            "high": 15000000,
-            "currency": "AED"
-          },
-          "address": {
-            "street": "",
-            "locality": "Template District",
-            "region": "Template Region",
-            "postalCode": "",
-            "country": "AE"
-          },
-          "geo": {
-            "latitude": null,
-            "longitude": null
-          },
-          "developer": {
-            "name": "Heights Luxury Template",
-            "url": null,
-            "logo": null
-          }
-        }
-      },
-      "showInNav": false
+      "required": true,
+      "showInNav": false,
+      "imageSlots": [
+        "image"
+      ],
+      "description": "Meta tags, social sharing image, JSON-LD structured data."
     },
     {
       "id": "hero",
+      "data": {
+        "subtext": "Envisioned as an exclusive retreat lifestyle, where green landscapes come together to form a vibrant and sustainable community.",
+        "headline": "A Sanctuary of",
+        "heroVideo": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/shared-defaults/demo-video.mp4",
+        "scrollLabel": "Scroll to explore",
+        "mobileLayout": "fullscreen",
+        "heroMediaType": "image",
+        "headlineItalic": "Refined Living",
+        "overlayEnabled": true,
+        "backgroundImage": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/sites/luxury-test/hero/backgroundImage.jpeg",
+        "backgroundImageAlt": "Heights Luxury Template exterior view",
+        "backgroundImageCarousel": [
+          {
+            "alt": "Heights Luxury Template exterior view",
+            "src": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/shared-defaults/default-hero.jpg"
+          },
+          {
+            "alt": "Interior living space",
+            "src": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/shared-defaults/default-secondary.jpg"
+          },
+          {
+            "alt": "Landscape and amenities",
+            "src": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/shared-defaults/default-hero.jpg"
+          }
+        ]
+      },
       "name": "Hero Section",
-      "description": "Full-screen hero with headline, subtext, and background media.",
-      "required": true,
-      "enabled": true,
-      "imageSlots": [
-        "backgroundImage",
-        "src"
-      ],
       "schema": {
         "type": "object",
         "required": [
           "headline"
         ],
         "properties": {
-          "heroMediaType": {
-            "type": "string",
-            "uiLabel": "Media Type",
-            "uiWidget": "select",
-            "uiSection": "media",
-            "options": [
-              {
-                "value": "image",
-                "label": "Single Image"
-              },
-              {
-                "value": "carousel",
-                "label": "Carousel"
-              },
-              {
-                "value": "video",
-                "label": "Video"
-              }
-            ],
-            "uiOrder": 10
-          },
-          "headline": {
-            "type": "string",
-            "uiLabel": "Headline",
-            "uiSection": "content"
-          },
-          "headlineItalic": {
-            "type": "string",
-            "uiLabel": "Headline Italic Part",
-            "uiSection": "content"
-          },
           "subtext": {
             "type": "string",
             "uiLabel": "Subtext",
             "uiWidget": "textarea",
             "uiSection": "content"
           },
-          "backgroundImage": {
+          "headline": {
             "type": "string",
-            "uiLabel": "Background Image",
-            "uiWidget": "imageUpload",
-            "uiShowWhen": {
-              "sibling": "heroMediaType",
-              "value": "image"
-            }
-          },
-          "backgroundImageAlt": {
-            "type": "string",
-            "uiLabel": "Background Image Alt Text",
-            "uiShowWhen": {
-              "sibling": "heroMediaType",
-              "value": "image"
-            }
-          },
-          "backgroundImageCarousel": {
-            "type": "array",
-            "items": {
-              "type": "object",
-              "properties": {
-                "src": {
-                  "type": "string",
-                  "uiLabel": "Image",
-                  "uiWidget": "imageUpload"
-                },
-                "alt": {
-                  "type": "string",
-                  "uiLabel": "Alt Text"
-                }
-              }
-            },
-            "uiLabel": "Carousel Images",
-            "uiWidget": "repeater",
-            "constraints": {
-              "minItems": 2,
-              "maxItems": 10,
-              "canAdd": true,
-              "canRemove": true
-            },
-            "uiShowWhen": {
-              "sibling": "heroMediaType",
-              "value": "carousel"
-            }
+            "uiLabel": "Headline",
+            "uiSection": "content"
           },
           "heroVideo": {
             "type": "string",
             "uiLabel": "Background Video",
             "uiWidget": "fileUpload",
             "uiShowWhen": {
-              "sibling": "heroMediaType",
-              "value": "video"
+              "value": "video",
+              "sibling": "heroMediaType"
             }
           },
           "scrollLabel": {
@@ -525,194 +421,256 @@
           },
           "mobileLayout": {
             "type": "string",
-            "uiLabel": "Mobile Layout",
-            "uiWidget": "select",
-            "uiSection": "layout",
             "options": [
               {
-                "value": "fullscreen",
-                "label": "Full Screen"
+                "label": "Full Screen",
+                "value": "fullscreen"
               },
               {
-                "value": "auto",
-                "label": "Auto (Content Height)"
+                "label": "Auto (Content Height)",
+                "value": "auto"
               }
-            ]
+            ],
+            "uiLabel": "Mobile Layout",
+            "uiWidget": "select",
+            "uiSection": "layout"
+          },
+          "heroMediaType": {
+            "type": "string",
+            "options": [
+              {
+                "label": "Single Image",
+                "value": "image"
+              },
+              {
+                "label": "Carousel",
+                "value": "carousel"
+              },
+              {
+                "label": "Video",
+                "value": "video"
+              }
+            ],
+            "uiLabel": "Media Type",
+            "uiOrder": 10,
+            "uiWidget": "select",
+            "uiSection": "media"
+          },
+          "headlineItalic": {
+            "type": "string",
+            "uiLabel": "Headline Italic Part",
+            "uiSection": "content"
           },
           "overlayEnabled": {
             "type": "boolean",
             "uiLabel": "Enable Overlay",
-            "description": "Dark overlay on hero background for text readability",
-            "uiSection": "layout"
+            "uiSection": "layout",
+            "description": "Dark overlay on hero background for text readability"
+          },
+          "backgroundImage": {
+            "type": "string",
+            "uiLabel": "Background Image",
+            "uiWidget": "imageUpload",
+            "uiShowWhen": {
+              "value": "image",
+              "sibling": "heroMediaType"
+            }
+          },
+          "backgroundImageAlt": {
+            "type": "string",
+            "uiLabel": "Background Image Alt Text",
+            "uiShowWhen": {
+              "value": "image",
+              "sibling": "heroMediaType"
+            }
+          },
+          "backgroundImageCarousel": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "alt": {
+                  "type": "string",
+                  "uiLabel": "Alt Text"
+                },
+                "src": {
+                  "type": "string",
+                  "uiLabel": "Image",
+                  "uiWidget": "imageUpload"
+                }
+              }
+            },
+            "uiLabel": "Carousel Images",
+            "uiWidget": "repeater",
+            "uiShowWhen": {
+              "value": "carousel",
+              "sibling": "heroMediaType"
+            },
+            "constraints": {
+              "canAdd": true,
+              "maxItems": 10,
+              "minItems": 2,
+              "canRemove": true
+            }
           }
         }
       },
+      "enabled": true,
+      "dataType": "object",
+      "required": true,
+      "showInNav": false,
+      "imageSlots": [
+        "backgroundImage",
+        "src"
+      ],
+      "description": "Full-screen hero with headline, subtext, and background media.",
       "styleControls": {
         "fields": {
+          "subtext": [
+            {
+              "max": 1.5,
+              "min": 0.75,
+              "step": 0.125,
+              "type": "slider",
+              "unit": "rem",
+              "label": "Size",
+              "default": "1rem",
+              "property": "fontSize",
+              "responsive": true
+            },
+            {
+              "type": "colorGrid",
+              "label": "Text Color",
+              "default": "rgba(255,255,255,0.8)",
+              "presets": [
+                {
+                  "label": "White",
+                  "value": "rgba(255,255,255,0.8)"
+                },
+                {
+                  "label": "Muted",
+                  "value": "rgba(255,255,255,0.5)"
+                },
+                {
+                  "label": "Dark",
+                  "value": "#1c1917"
+                }
+              ],
+              "property": "color"
+            }
+          ],
           "headline": [
             {
-              "type": "slider",
-              "property": "fontSize",
-              "label": "Size",
-              "responsive": true,
-              "min": 2,
               "max": 6,
+              "min": 2,
               "step": 0.25,
+              "type": "slider",
               "unit": "rem",
-              "default": "3.5rem"
+              "label": "Size",
+              "default": "3.5rem",
+              "property": "fontSize",
+              "responsive": true
             },
             {
               "type": "buttonGroup",
-              "property": "fontWeight",
               "label": "Weight",
+              "default": "300",
               "options": [
                 {
-                  "value": "300",
-                  "label": "Light"
+                  "label": "Light",
+                  "value": "300"
                 },
                 {
-                  "value": "400",
-                  "label": "Regular"
+                  "label": "Regular",
+                  "value": "400"
                 },
                 {
-                  "value": "600",
-                  "label": "Semi"
+                  "label": "Semi",
+                  "value": "600"
                 }
               ],
-              "default": "300"
+              "property": "fontWeight"
             },
             {
               "type": "colorGrid",
-              "property": "color",
               "label": "Text Color",
+              "default": "#ffffff",
               "presets": [
                 {
-                  "value": "#ffffff",
-                  "label": "White"
+                  "label": "White",
+                  "value": "#ffffff"
                 },
                 {
-                  "value": "#e7e5e4",
-                  "label": "Light"
+                  "label": "Light",
+                  "value": "#e7e5e4"
                 },
                 {
-                  "value": "#1c1917",
-                  "label": "Dark"
+                  "label": "Dark",
+                  "value": "#1c1917"
                 }
               ],
-              "default": "#ffffff"
-            }
-          ],
-          "subtext": [
-            {
-              "type": "slider",
-              "property": "fontSize",
-              "label": "Size",
-              "responsive": true,
-              "min": 0.75,
-              "max": 1.5,
-              "step": 0.125,
-              "unit": "rem",
-              "default": "1rem"
-            },
-            {
-              "type": "colorGrid",
-              "property": "color",
-              "label": "Text Color",
-              "presets": [
-                {
-                  "value": "rgba(255,255,255,0.8)",
-                  "label": "White"
-                },
-                {
-                  "value": "rgba(255,255,255,0.5)",
-                  "label": "Muted"
-                },
-                {
-                  "value": "#1c1917",
-                  "label": "Dark"
-                }
-              ],
-              "default": "rgba(255,255,255,0.8)"
+              "property": "color"
             }
           ]
         }
-      },
-      "dataType": "object",
-      "data": {
-        "heroMediaType": "image",
-        "headline": "A Sanctuary of",
-        "headlineItalic": "Refined Living",
-        "subtext": "Envisioned as an exclusive retreat lifestyle, where green landscapes come together to form a vibrant and sustainable community.",
-        "backgroundImage": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/shared-defaults/default-hero.jpg",
-        "backgroundImageAlt": "Heights Luxury Template exterior view",
-        "backgroundImageCarousel": [
-          {
-            "src": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/shared-defaults/default-hero.jpg",
-            "alt": "Heights Luxury Template exterior view"
-          },
-          {
-            "src": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/shared-defaults/default-secondary.jpg",
-            "alt": "Interior living space"
-          },
-          {
-            "src": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/shared-defaults/default-hero.jpg",
-            "alt": "Landscape and amenities"
-          }
-        ],
-        "heroVideo": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/shared-defaults/demo-video.mp4",
-        "scrollLabel": "Scroll to explore",
-        "mobileLayout": "fullscreen",
-        "overlayEnabled": true
-      },
-      "showInNav": false
+      }
     },
     {
       "id": "introduction",
+      "data": {
+        "body": "The masterplan weaves meandering pathways, lush green spaces, tranquil courtyards, and cascading water features into a harmonious environment that inspires movement, calm, and connection with the outdoors. Integrated nature trails, fitness areas, and meditation spaces support a holistic way of life, designed for those who seek the extraordinary.",
+        "eyebrow": "The Vision",
+        "heading": "Nature-led living, elevated to an art form."
+      },
       "name": "Introduction",
-      "description": "Two-column vision statement with eyebrow, heading, and body text.",
-      "required": false,
-      "enabled": true,
       "schema": {
         "type": "object",
         "properties": {
-          "eyebrow": {
-            "type": "string",
-            "uiLabel": "Eyebrow Text",
-            "uiSection": "content"
-          },
-          "heading": {
-            "type": "string",
-            "uiLabel": "Heading",
-            "uiSection": "content"
-          },
           "body": {
             "type": "string",
             "uiLabel": "Body Text",
             "uiWidget": "textarea",
             "uiSection": "content"
+          },
+          "eyebrow": {
+            "type": "string",
+            "uiLabel": "Eyebrow Text",
+            "uiSection": "content"
+          },
+          "heading": {
+            "type": "string",
+            "uiLabel": "Heading",
+            "uiSection": "content"
           }
         }
       },
+      "enabled": true,
       "dataType": "object",
-      "data": {
-        "eyebrow": "The Vision",
-        "heading": "Nature-led living, elevated to an art form.",
-        "body": "The masterplan weaves meandering pathways, lush green spaces, tranquil courtyards, and cascading water features into a harmonious environment that inspires movement, calm, and connection with the outdoors. Integrated nature trails, fitness areas, and meditation spaces support a holistic way of life, designed for those who seek the extraordinary."
-      },
-      "showInNav": true
+      "required": false,
+      "showInNav": true,
+      "description": "Two-column vision statement with eyebrow, heading, and body text."
     },
     {
       "id": "media-showcase",
+      "data": {
+        "caption": "",
+        "eyebrow": "Immersive Experience",
+        "heading": "Virtual Tour",
+        "mediaAlt": "Virtual tour of the Heights Luxury Template",
+        "iframeUrl": "",
+        "mediaFile": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/shared-defaults/default-secondary.jpg",
+        "mediaType": "image",
+        "iframeTitle": "Heights Luxury Template Virtual Tour"
+      },
       "name": "Media Showcase",
-      "description": "Full-width virtual tour section supporting image, video, or iframe embed.",
-      "required": false,
-      "enabled": true,
-      "imageSlots": [
-        "mediaFile"
-      ],
       "schema": {
         "type": "object",
         "properties": {
+          "caption": {
+            "type": "string",
+            "uiLabel": "Caption",
+            "uiSection": "content"
+          },
           "eyebrow": {
             "type": "string",
             "uiLabel": "Eyebrow Text",
@@ -723,109 +681,118 @@
             "uiLabel": "Heading",
             "uiSection": "content"
           },
-          "mediaType": {
-            "type": "string",
-            "uiLabel": "Media Type",
-            "uiWidget": "select",
-            "uiSection": "media",
-            "options": [
-              {
-                "value": "image",
-                "label": "Image"
-              },
-              {
-                "value": "video",
-                "label": "Video"
-              },
-              {
-                "value": "iframe",
-                "label": "Embed (YouTube / 360 Tour)"
-              }
-            ],
-            "uiOrder": 10
-          },
-          "mediaFile": {
-            "type": "string",
-            "uiLabel": "Image or Video File",
-            "uiWidget": "fileUpload",
-            "uiShowWhen": {
-              "sibling": "mediaType",
-              "value": "image"
-            }
-          },
           "mediaAlt": {
             "type": "string",
             "uiLabel": "Image Alt Text",
             "uiShowWhen": {
-              "sibling": "mediaType",
-              "value": "image"
+              "value": "image",
+              "sibling": "mediaType"
             }
           },
           "iframeUrl": {
             "type": "string",
             "uiLabel": "Embed URL (YouTube / 360 Tour)",
             "uiShowWhen": {
-              "sibling": "mediaType",
-              "value": "iframe"
+              "value": "iframe",
+              "sibling": "mediaType"
             }
+          },
+          "mediaFile": {
+            "type": "string",
+            "uiLabel": "Image or Video File",
+            "uiWidget": "fileUpload",
+            "uiShowWhen": {
+              "value": "image",
+              "sibling": "mediaType"
+            }
+          },
+          "mediaType": {
+            "type": "string",
+            "options": [
+              {
+                "label": "Image",
+                "value": "image"
+              },
+              {
+                "label": "Video",
+                "value": "video"
+              },
+              {
+                "label": "Embed (YouTube / 360 Tour)",
+                "value": "iframe"
+              }
+            ],
+            "uiLabel": "Media Type",
+            "uiOrder": 10,
+            "uiWidget": "select",
+            "uiSection": "media"
           },
           "iframeTitle": {
             "type": "string",
             "uiLabel": "Embed Title (accessibility)",
             "uiShowWhen": {
-              "sibling": "mediaType",
-              "value": "iframe"
+              "value": "iframe",
+              "sibling": "mediaType"
             }
-          },
-          "caption": {
-            "type": "string",
-            "uiLabel": "Caption",
-            "uiSection": "content"
           }
         }
       },
+      "enabled": true,
       "dataType": "object",
-      "data": {
-        "eyebrow": "Immersive Experience",
-        "heading": "Virtual Tour",
-        "mediaType": "image",
-        "mediaFile": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/shared-defaults/default-secondary.jpg",
-        "mediaAlt": "Virtual tour of the Heights Luxury Template",
-        "iframeUrl": "",
-        "iframeTitle": "Heights Luxury Template Virtual Tour",
-        "caption": ""
-      },
-      "showInNav": true
+      "required": false,
+      "showInNav": true,
+      "imageSlots": [
+        "mediaFile"
+      ],
+      "description": "Full-width virtual tour section supporting image, video, or iframe embed."
     },
     {
       "id": "price-unlock",
+      "data": {
+        "price": "AED 6,720,888",
+        "state": "locked",
+        "eyebrow": "Investment",
+        "heading": "Pricing & Floor Plans",
+        "subtext": "Register your interest to receive exclusive access to our detailed pricing, payment plans, and comprehensive floor layouts for all property types.",
+        "siteToken": "70d0bf7f-0acb-40ac-8d92-b998fcb1bbd6",
+        "successNote": "Our private advisory team has received your request and will contact you shortly with the full brochure and tailored payment plans.",
+        "modalEyebrow": "Exclusive Access",
+        "modalHeading": "Unlock Pricing",
+        "modalSubtext": "Provide your details to instantly reveal exclusive pricing, payment plans, and comprehensive floor layouts.",
+        "modalSubmitText": "Reveal Price",
+        "supabaseAnonKey": "sb_publishable_-Gf9LXspmXcMJCTebm2EGA_RXQqvkWT",
+        "unlockButtonText": "Unlock Price",
+        "submissionEndpoint": "https://ryzeqjusawykhpzqavzr.supabase.co/functions/v1/submit-form"
+      },
       "name": "Pricing",
-      "description": "Pricing section with a lead-capture modal gate to reveal the property price.",
-      "required": false,
-      "enabled": true,
       "schema": {
         "type": "object",
         "properties": {
+          "price": {
+            "type": "string",
+            "uiLabel": "Price",
+            "uiSection": "content"
+          },
           "state": {
             "type": "string",
-            "uiLabel": "Preview State",
-            "uiWidget": "select",
             "options": [
               {
-                "value": "locked",
-                "label": "Locked (price blurred, unlock button visible)"
+                "label": "Locked (price blurred, unlock button visible)",
+                "value": "locked"
               },
               {
-                "value": "modal",
-                "label": "Modal Open (contact form visible)"
+                "label": "Modal Open (contact form visible)",
+                "value": "modal"
               },
               {
-                "value": "unlocked",
-                "label": "Unlocked (price revealed, success message)"
+                "label": "Unlocked (price revealed, success message)",
+                "value": "unlocked"
               }
             ],
+            "uiLabel": "Preview State",
+            "uiOrder": 0,
             "aiIgnore": true,
-            "uiOrder": 0
+            "uiWidget": "select"
           },
           "eyebrow": {
             "type": "string",
@@ -843,15 +810,10 @@
             "uiWidget": "textarea",
             "uiSection": "content"
           },
-          "price": {
+          "siteToken": {
             "type": "string",
-            "uiLabel": "Price",
-            "uiSection": "content"
-          },
-          "unlockButtonText": {
-            "type": "string",
-            "uiLabel": "Unlock Button Text",
-            "uiSection": "content"
+            "aiIgnore": true,
+            "description": "System Injected — deployment auth token"
           },
           "successNote": {
             "type": "string",
@@ -880,54 +842,50 @@
             "uiLabel": "Modal Submit Button Text",
             "uiSection": "content"
           },
-          "submissionEndpoint": {
-            "type": "string",
-            "description": "System Injected — Supabase Edge Function URL",
-            "aiIgnore": true
-          },
-          "siteToken": {
-            "type": "string",
-            "description": "System Injected — deployment auth token",
-            "aiIgnore": true
-          },
           "supabaseAnonKey": {
             "type": "string",
-            "description": "System Injected — Supabase anon key",
-            "aiIgnore": true
+            "aiIgnore": true,
+            "description": "System Injected — Supabase anon key"
+          },
+          "unlockButtonText": {
+            "type": "string",
+            "uiLabel": "Unlock Button Text",
+            "uiSection": "content"
+          },
+          "submissionEndpoint": {
+            "type": "string",
+            "aiIgnore": true,
+            "description": "System Injected — Supabase Edge Function URL"
           }
         }
       },
+      "enabled": true,
       "dataType": "object",
-      "data": {
-        "state": "locked",
-        "eyebrow": "Investment",
-        "heading": "Pricing & Floor Plans",
-        "subtext": "Register your interest to receive exclusive access to our detailed pricing, payment plans, and comprehensive floor layouts for all property types.",
-        "price": "AED 6,720,888",
-        "unlockButtonText": "Unlock Price",
-        "successNote": "Our private advisory team has received your request and will contact you shortly with the full brochure and tailored payment plans.",
-        "modalEyebrow": "Exclusive Access",
-        "modalHeading": "Unlock Pricing",
-        "modalSubtext": "Provide your details to instantly reveal exclusive pricing, payment plans, and comprehensive floor layouts.",
-        "modalSubmitText": "Reveal Price",
-        "submissionEndpoint": null,
-        "siteToken": null,
-        "supabaseAnonKey": null
-      },
-      "showInNav": false
+      "required": false,
+      "showInNav": false,
+      "description": "Pricing section with a lead-capture modal gate to reveal the property price."
     },
     {
       "id": "brochure",
+      "data": {
+        "body": ",m ,m m,  mn mn nnknDownload our comprehensive brochure to explore the masterplan,  architectural details, amenities, and lifestyle offerings in exquisite detail.",
+        "eyebrow": "Discover More",
+        "heading": "Project Brochure",
+        "buttonText": "Download PDF",
+        "brochureFile": "",
+        "backgroundImage": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/shared-defaults/default-secondary.jpg",
+        "backgroundImageAlt": "Interior of the Heights Luxury Template"
+      },
       "name": "Project Brochure",
-      "description": "Split-screen section with an image on one side and a brochure download CTA on the other.",
-      "required": false,
-      "enabled": true,
-      "imageSlots": [
-        "backgroundImage"
-      ],
       "schema": {
         "type": "object",
         "properties": {
+          "body": {
+            "type": "string",
+            "uiLabel": "Body Text",
+            "uiWidget": "textarea",
+            "uiSection": "content"
+          },
           "eyebrow": {
             "type": "string",
             "uiLabel": "Eyebrow Text",
@@ -936,12 +894,6 @@
           "heading": {
             "type": "string",
             "uiLabel": "Heading",
-            "uiSection": "content"
-          },
-          "body": {
-            "type": "string",
-            "uiLabel": "Body Text",
-            "uiWidget": "textarea",
             "uiSection": "content"
           },
           "buttonText": {
@@ -968,30 +920,80 @@
           }
         }
       },
+      "enabled": true,
       "dataType": "object",
-      "data": {
-        "eyebrow": "Discover More",
-        "heading": "Project Brochure",
-        "body": "Download our comprehensive brochure to explore the masterplan, architectural details, amenities, and lifestyle offerings in exquisite detail.",
-        "buttonText": "Download PDF",
-        "brochureFile": "",
-        "backgroundImage": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/shared-defaults/default-secondary.jpg",
-        "backgroundImageAlt": "Interior of the Heights Luxury Template"
-      },
-      "showInNav": false
+      "required": false,
+      "showInNav": false,
+      "imageSlots": [
+        "backgroundImage"
+      ],
+      "description": "Split-screen section with an image on one side and a brochure download CTA on the other."
     },
     {
       "id": "amenities",
+      "data": {
+        "items": [
+          {
+            "image": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/shared-defaults/default-hero.jpg",
+            "title": "Wellness Centre",
+            "imageAlt": "Wellness Centre",
+            "description": "State-of-the-art facilities for holistic well-being."
+          },
+          {
+            "image": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/shared-defaults/default-secondary.jpg",
+            "title": "Private Beach",
+            "imageAlt": "Private Beach",
+            "description": "Exclusive access to pristine white sands."
+          },
+          {
+            "image": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/shared-defaults/default-hero.jpg",
+            "title": "Meditation Garden",
+            "imageAlt": "Meditation Garden",
+            "description": "Serene spaces designed for mindfulness."
+          },
+          {
+            "image": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/shared-defaults/default-secondary.jpg",
+            "title": "Social Terrace",
+            "imageAlt": "Social Terrace",
+            "description": "Elegant venues for evening gatherings."
+          }
+        ],
+        "eyebrow": "Lifestyle",
+        "heading": "World-Class Amenities",
+        "subtext": "Every detail, from tranquil pathways to vibrant social spaces, is thoughtfully designed to nurture both body and mind."
+      },
       "name": "Amenities",
-      "description": "Editorial image grid showcasing world-class amenities.",
-      "required": false,
-      "enabled": true,
-      "imageSlots": [
-        "items[*].image"
-      ],
       "schema": {
         "type": "object",
         "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "image": {
+                  "type": "string",
+                  "uiLabel": "Image",
+                  "uiWidget": "imageUpload"
+                },
+                "title": {
+                  "type": "string",
+                  "uiLabel": "Title"
+                },
+                "imageAlt": {
+                  "type": "string",
+                  "uiLabel": "Image Alt Text"
+                },
+                "description": {
+                  "type": "string",
+                  "uiLabel": "Description"
+                }
+              }
+            },
+            "uiLabel": "Amenity Cards",
+            "uiWidget": "repeater",
+            "uiSection": "content"
+          },
           "eyebrow": {
             "type": "string",
             "uiLabel": "Eyebrow Text",
@@ -1007,105 +1009,47 @@
             "uiLabel": "Subtext",
             "uiWidget": "textarea",
             "uiSection": "content"
-          },
-          "items": {
-            "type": "array",
-            "items": {
-              "type": "object",
-              "properties": {
-                "image": {
-                  "type": "string",
-                  "uiLabel": "Image",
-                  "uiWidget": "imageUpload"
-                },
-                "imageAlt": {
-                  "type": "string",
-                  "uiLabel": "Image Alt Text"
-                },
-                "title": {
-                  "type": "string",
-                  "uiLabel": "Title"
-                },
-                "description": {
-                  "type": "string",
-                  "uiLabel": "Description"
-                }
-              }
-            },
-            "uiLabel": "Amenity Cards",
-            "uiWidget": "repeater",
-            "uiSection": "content"
           }
         }
       },
+      "enabled": true,
       "dataType": "object",
-      "data": {
-        "eyebrow": "Lifestyle",
-        "heading": "World-Class Amenities",
-        "subtext": "Every detail, from tranquil pathways to vibrant social spaces, is thoughtfully designed to nurture both body and mind.",
-        "items": [
-          {
-            "image": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/shared-defaults/default-hero.jpg",
-            "imageAlt": "Wellness Centre",
-            "title": "Wellness Centre",
-            "description": "State-of-the-art facilities for holistic well-being."
-          },
-          {
-            "image": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/shared-defaults/default-secondary.jpg",
-            "imageAlt": "Private Beach",
-            "title": "Private Beach",
-            "description": "Exclusive access to pristine white sands."
-          },
-          {
-            "image": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/shared-defaults/default-hero.jpg",
-            "imageAlt": "Meditation Garden",
-            "title": "Meditation Garden",
-            "description": "Serene spaces designed for mindfulness."
-          },
-          {
-            "image": "https://pub-da5fe52c12854625bef20ed173f635f1.r2.dev/shared-defaults/default-secondary.jpg",
-            "imageAlt": "Social Terrace",
-            "title": "Social Terrace",
-            "description": "Elegant venues for evening gatherings."
-          }
-        ]
-      },
-      "showInNav": true
+      "required": false,
+      "showInNav": true,
+      "imageSlots": [
+        "items[*].image"
+      ],
+      "description": "Editorial image grid showcasing world-class amenities."
     },
     {
       "id": "testimonials",
+      "data": {
+        "items": [
+          {
+            "name": "Template Client One",
+            "text": "The attention to detail and quality of finishes exceeded all expectations. This is truly luxury living at its finest.",
+            "photo": null,
+            "rating": 5
+          },
+          {
+            "name": "Template Client Two",
+            "text": "From the first viewing to move-in, the entire experience was seamless. The team's professionalism is unmatched.",
+            "photo": null,
+            "rating": 5
+          }
+        ],
+        "sectionTitle": "What Our Clients Say",
+        "sectionEyebrow": "Testimonials"
+      },
       "name": "Testimonials",
-      "description": "Client testimonials with photos, names, and ratings.",
-      "required": false,
-      "enabled": true,
-      "imageSlots": [
-        "items.photo"
-      ],
       "schema": {
         "type": "object",
         "required": [
           "items"
         ],
         "properties": {
-          "sectionEyebrow": {
-            "type": "string",
-            "uiLabel": "Section Eyebrow",
-            "uiSection": "content"
-          },
-          "sectionTitle": {
-            "type": "string",
-            "uiLabel": "Section Title",
-            "uiSection": "content"
-          },
           "items": {
             "type": "array",
-            "uiLabel": "Testimonials",
-            "uiWidget": "repeater",
-            "constraints": {
-              "maxItems": 10,
-              "canAdd": true,
-              "canRemove": true
-            },
             "items": {
               "type": "object",
               "properties": {
@@ -1113,56 +1057,68 @@
                   "type": "string",
                   "uiLabel": "Name"
                 },
-                "photo": {
-                  "type": "string",
-                  "uiLabel": "Photo",
-                  "uiWidget": "imageUpload"
-                },
                 "text": {
                   "type": "string",
                   "uiLabel": "Testimonial",
                   "uiWidget": "textarea"
                 },
+                "photo": {
+                  "type": "string",
+                  "uiLabel": "Photo",
+                  "uiWidget": "imageUpload"
+                },
                 "rating": {
+                  "max": 5,
+                  "min": 1,
+                  "step": 1,
                   "type": "number",
                   "uiLabel": "Rating (1-5)",
-                  "uiWidget": "slider",
-                  "min": 1,
-                  "max": 5,
-                  "step": 1
+                  "uiWidget": "slider"
                 }
               }
+            },
+            "uiLabel": "Testimonials",
+            "uiWidget": "repeater",
+            "constraints": {
+              "canAdd": true,
+              "maxItems": 10,
+              "canRemove": true
             }
+          },
+          "sectionTitle": {
+            "type": "string",
+            "uiLabel": "Section Title",
+            "uiSection": "content"
+          },
+          "sectionEyebrow": {
+            "type": "string",
+            "uiLabel": "Section Eyebrow",
+            "uiSection": "content"
           }
         }
       },
+      "enabled": true,
       "dataType": "object",
-      "data": {
-        "sectionEyebrow": "Testimonials",
-        "sectionTitle": "What Our Clients Say",
-        "items": [
-          {
-            "name": "Template Client One",
-            "photo": null,
-            "text": "The attention to detail and quality of finishes exceeded all expectations. This is truly luxury living at its finest.",
-            "rating": 5
-          },
-          {
-            "name": "Template Client Two",
-            "photo": null,
-            "text": "From the first viewing to move-in, the entire experience was seamless. The team's professionalism is unmatched.",
-            "rating": 5
-          }
-        ]
-      },
-      "showInNav": false
+      "required": false,
+      "showInNav": false,
+      "imageSlots": [
+        "items.photo"
+      ],
+      "description": "Client testimonials with photos, names, and ratings."
     },
     {
       "id": "contact-form",
+      "data": {
+        "eyebrow": "Connect",
+        "heading": "Register Interest",
+        "subtext": "Get in touch with our private property advisors.",
+        "siteToken": "70d0bf7f-0acb-40ac-8d92-b998fcb1bbd6",
+        "submitButton": "Submit Inquiry",
+        "successMessage": "Thank you. Our advisory team will contact you shortly.",
+        "supabaseAnonKey": "sb_publishable_-Gf9LXspmXcMJCTebm2EGA_RXQqvkWT",
+        "submissionEndpoint": "https://ryzeqjusawykhpzqavzr.supabase.co/functions/v1/submit-form"
+      },
       "name": "Contact Form",
-      "description": "Register interest form for private property advisors.",
-      "required": true,
-      "enabled": true,
       "schema": {
         "type": "object",
         "required": [
@@ -1184,6 +1140,11 @@
             "uiLabel": "Form Subtext",
             "uiSection": "content"
           },
+          "siteToken": {
+            "type": "string",
+            "aiIgnore": true,
+            "description": "System Injected — deployment auth token"
+          },
           "submitButton": {
             "type": "string",
             "uiLabel": "Submit Button Label",
@@ -1194,42 +1155,34 @@
             "uiLabel": "Success Message",
             "uiSection": "content"
           },
-          "submissionEndpoint": {
-            "type": "string",
-            "description": "System Injected — Supabase Edge Function URL",
-            "aiIgnore": true
-          },
-          "siteToken": {
-            "type": "string",
-            "description": "System Injected — deployment auth token",
-            "aiIgnore": true
-          },
           "supabaseAnonKey": {
             "type": "string",
-            "description": "System Injected — Supabase anon key",
-            "aiIgnore": true
+            "aiIgnore": true,
+            "description": "System Injected — Supabase anon key"
+          },
+          "submissionEndpoint": {
+            "type": "string",
+            "aiIgnore": true,
+            "description": "System Injected — Supabase Edge Function URL"
           }
         }
       },
+      "enabled": true,
       "dataType": "object",
-      "data": {
-        "eyebrow": "Connect",
-        "heading": "Register Interest",
-        "subtext": "Get in touch with our private property advisors.",
-        "submitButton": "Submit Inquiry",
-        "successMessage": "Thank you. Our advisory team will contact you shortly.",
-        "submissionEndpoint": null,
-        "siteToken": null,
-        "supabaseAnonKey": null
-      },
-      "showInNav": true
+      "required": true,
+      "showInNav": true,
+      "description": "Register interest form for private property advisors."
     },
     {
       "id": "footer",
+      "data": {
+        "branding": "Template by Heights Luxury",
+        "logoText": "HEIGHTS",
+        "copyright": "2025 Heights Luxury Template. All rights reserved.",
+        "termsLabel": "Terms of Use",
+        "privacyLabel": "Privacy Policy"
+      },
       "name": "Footer",
-      "description": "Footer with logo, legal links, and branding.",
-      "required": true,
-      "enabled": true,
       "schema": {
         "type": "object",
         "required": [
@@ -1237,6 +1190,11 @@
           "copyright"
         ],
         "properties": {
+          "branding": {
+            "type": "string",
+            "uiLabel": "Branding Text",
+            "uiSection": "content"
+          },
           "logoText": {
             "type": "string",
             "uiLabel": "Logo Text",
@@ -1247,39 +1205,33 @@
             "uiLabel": "Copyright Text",
             "uiSection": "content"
           },
-          "branding": {
+          "termsLabel": {
             "type": "string",
-            "uiLabel": "Branding Text",
+            "uiLabel": "Terms of Use Label",
             "uiSection": "content"
           },
           "privacyLabel": {
             "type": "string",
             "uiLabel": "Privacy Policy Label",
             "uiSection": "content"
-          },
-          "termsLabel": {
-            "type": "string",
-            "uiLabel": "Terms of Use Label",
-            "uiSection": "content"
           }
         }
       },
+      "enabled": true,
       "dataType": "object",
-      "data": {
-        "logoText": "HEIGHTS",
-        "copyright": "2025 Heights Luxury Template. All rights reserved.",
-        "branding": "Template by Heights Luxury",
-        "privacyLabel": "Privacy Policy",
-        "termsLabel": "Terms of Use"
-      },
-      "showInNav": false
+      "required": true,
+      "showInNav": false,
+      "description": "Footer with logo, legal links, and branding."
     },
     {
       "id": "error-page",
+      "data": {
+        "errorCode": "404",
+        "errorTitle": "Page Not Found",
+        "errorMessage": "The page you are looking for does not exist or has been moved.",
+        "returnHomeText": "Return Home"
+      },
       "name": "404 Error Page",
-      "description": "Customizable 404 not found page.",
-      "required": true,
-      "enabled": true,
       "schema": {
         "type": "object",
         "required": [
@@ -1309,21 +1261,33 @@
           }
         }
       },
+      "enabled": true,
       "dataType": "object",
-      "data": {
-        "errorCode": "404",
-        "errorTitle": "Page Not Found",
-        "errorMessage": "The page you are looking for does not exist or has been moved.",
-        "returnHomeText": "Return Home"
-      },
-      "showInNav": false
+      "required": true,
+      "showInNav": false,
+      "description": "Customizable 404 not found page."
     },
     {
       "id": "theme",
+      "data": {
+        "colors": {
+          "muted": "#888888",
+          "accent": "#C3A370",
+          "border": "#E0DDD8",
+          "primary": "#0A1118",
+          "surface": "#F7F6F2",
+          "background": "#ffffff",
+          "primaryForeground": "#ffffff"
+        },
+        "radius": {
+          "base": "0px"
+        },
+        "typography": {
+          "fontSans": "'Inter', sans-serif",
+          "fontSerif": "'Playfair Display', serif"
+        }
+      },
       "name": "Theme",
-      "description": "Colors, fonts, and border radius.",
-      "required": true,
-      "enabled": true,
       "schema": {
         "type": "object",
         "properties": {
@@ -1331,33 +1295,43 @@
             "type": "object",
             "uiLabel": "Colors",
             "properties": {
-              "primary": {
-                "type": "color",
-                "uiLabel": "Primary Color"
-              },
-              "primaryForeground": {
-                "type": "color",
-                "uiLabel": "Primary Text"
-              },
-              "background": {
-                "type": "color",
-                "uiLabel": "Background"
-              },
-              "surface": {
-                "type": "color",
-                "uiLabel": "Surface"
-              },
               "muted": {
                 "type": "color",
                 "uiLabel": "Muted"
+              },
+              "accent": {
+                "type": "color",
+                "uiLabel": "Accent Color"
               },
               "border": {
                 "type": "color",
                 "uiLabel": "Border"
               },
-              "accent": {
+              "primary": {
                 "type": "color",
-                "uiLabel": "Accent Color"
+                "uiLabel": "Primary Color"
+              },
+              "surface": {
+                "type": "color",
+                "uiLabel": "Surface"
+              },
+              "background": {
+                "type": "color",
+                "uiLabel": "Background"
+              },
+              "primaryForeground": {
+                "type": "color",
+                "uiLabel": "Primary Text"
+              }
+            }
+          },
+          "radius": {
+            "type": "object",
+            "uiLabel": "Border Radius",
+            "properties": {
+              "base": {
+                "type": "string",
+                "uiLabel": "Base Radius"
               }
             }
           },
@@ -1374,58 +1348,84 @@
                 "uiLabel": "Heading Font"
               }
             }
-          },
-          "radius": {
-            "type": "object",
-            "uiLabel": "Border Radius",
-            "properties": {
-              "base": {
-                "type": "string",
-                "uiLabel": "Base Radius"
-              }
-            }
           }
         }
       },
+      "enabled": true,
       "dataType": "object",
-      "data": {
-        "colors": {
-          "primary": "#0A1118",
-          "primaryForeground": "#ffffff",
-          "background": "#ffffff",
-          "surface": "#F7F6F2",
-          "muted": "#888888",
-          "border": "#E0DDD8",
-          "accent": "#C3A370"
-        },
-        "typography": {
-          "fontSans": "'Inter', sans-serif",
-          "fontSerif": "'Playfair Display', serif"
-        },
-        "radius": {
-          "base": "0px"
-        }
-      },
-      "showInNav": false
+      "required": true,
+      "showInNav": false,
+      "description": "Colors, fonts, and border radius."
     }
   ],
-  "theme": {
-    "data": {
-      "colors": {
-        "primary": "#0A1118",
-        "primaryForeground": "#ffffff",
-        "background": "#ffffff",
-        "surface": "#F7F6F2",
-        "muted": "#888888",
-        "border": "#E0DDD8"
-      },
-      "typography": {
-        "fontSans": "'Inter', sans-serif",
-        "fontSerif": "'Playfair Display', serif"
-      },
-      "radius": {
-        "base": "0px"
-      }
+  "stateTypes": {
+    "hero.heroMediaType": {
+      "type": "enum",
+      "values": [
+        "image",
+        "carousel",
+        "video"
+      ],
+      "default": "image",
+      "persist": false,
+      "description": "Hero section media display mode"
+    },
+    "price-unlock.state": {
+      "type": "enum",
+      "values": [
+        "locked",
+        "modal",
+        "unlocked"
+      ],
+      "default": "locked",
+      "persist": true,
+      "description": "Price unlock gate state"
+    },
+    "media-showcase.mediaType": {
+      "type": "enum",
+      "values": [
+        "image",
+        "video",
+        "iframe"
+      ],
+      "default": "image",
+      "persist": false,
+      "description": "Media showcase content type"
+    }
+  },
+  "templateId": "heights-luxury",
+  "collections": [],
+  "leadSources": {
+    "contact": {
+      "kind": "contact",
+      "label": "Contact",
+      "sectionId": "contact-form"
+    },
+    "price-unlock": {
+      "kind": "gate",
+      "label": "Price Unlock",
+      "gateId": "lead-capture",
+      "sectionId": "price-unlock"
+    }
+  },
+  "assetStorage": {
+    "type": "r2",
+    "bucket": "template-assets",
+    "prefix": "templates/heights-luxury"
+  },
+  "globalSections": [
+    "navigation",
+    "footer",
+    "seo"
+  ],
+  "gateActionOwnership": {
+    "lead-capture": {
+      "price": [
+        "price-unlock"
+      ],
+      "brochure": [
+        "brochure"
+      ]
     }
   }
 }
